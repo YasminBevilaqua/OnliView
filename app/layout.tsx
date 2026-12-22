@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Onliview | Segurança e tecnologia",
+  title: "Onliview | Mult Tecnologia",
   description:
     "Soluções inteligentes em segurança, automação e conectividade para sua casa e empresa.",
 };

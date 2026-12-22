@@ -276,6 +276,10 @@ function Icon({
     flame: <><path d="M17 3c1 6-5 7-3 12 1-2 3-3 5-4 5 6 7 10 3 14a9 9 0 0 1-13-1c-4-5-1-11 3-15 0 4 1 5 2 6 2-4 0-8 3-12Z" /></>,
     phone: <><path d="M8 5h16v22H8zM12 9h8M12 13h8M12 17h4" /><circle cx="16" cy="23" r="1" /></>,
     instagram: <><rect x="4" y="4" width="24" height="24" rx="7" /><circle cx="16" cy="16" r="6" /><circle cx="23" cy="9" r="1" fill="currentColor" stroke="none" /></>,
+    mail: <><rect x="3" y="6" width="26" height="20" rx="3" /><path d="m4 8 12 10L28 8" /></>,
+    arrow: <><path d="M8 24 24 8M12 8h12v12" /></>,
+    down: <><path d="M16 5v20M8 17l8 8 8-8" /></>,
+    check: <><circle cx="16" cy="16" r="12" /><path d="m10 16 4 4 8-8" /></>,
     wrench: <><path d="M21 5a8 8 0 0 0-9 10L5 22a3 3 0 0 0 4 4l7-7a8 8 0 0 0 10-9l-5 5-5-5 5-5Z" /></>,
     gate: <><path d="M5 27V9l11-5 11 5v18M5 13h22M10 13v14m6-14v14m6-14v14" /><circle cx="23" cy="8" r="1" /></>,
     barrier: <><path d="M6 27V13h5v14M8 13V8h20v4H8ZM12 10h3m3 0h3m3 0h3" /><circle cx="6" cy="9" r="3" /></>,
@@ -334,7 +338,7 @@ export default function Home() {
               <a href="#contato">Contato</a>
             </nav>
             <a className="header-cta" href="https://wa.me/5592988186043" target="_blank" rel="noreferrer">
-              Solicitar orçamento <span aria-hidden="true">↗</span>
+              Solicitar orçamento <Icon name="arrow" />
             </a>
             <details className="mobile-menu">
               <summary aria-label="Abrir menu"><span /><span /><span /></summary>
@@ -362,13 +366,13 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="https://wa.me/5592988186043" target="_blank" rel="noreferrer">
-                Fale com um especialista <span aria-hidden="true">↗</span>
+                Fale com um especialista <Icon name="arrow" />
               </a>
-              <a className="text-link" href="#servicos">Conheça nossos serviços <span aria-hidden="true">↓</span></a>
+              <a className="text-link" href="#servicos">Conheça nossos serviços <Icon name="down" /></a>
             </div>
             <div className="hero-contact">
               <a href="tel:+5592988186043"><span className="contact-icon"><Icon name="phone" /></span>(92) 9 8818-6043</a>
-              <a href="mailto:onliview@onliview.com.br"><span className="contact-icon"><span className="mail-icon">✉</span></span>onliview@onliview.com.br</a>
+              <a href="mailto:onliview@onliview.com.br"><span className="contact-icon"><Icon name="mail" /></span>onliview@onliview.com.br</a>
             </div>
           </div>
         </div>
@@ -433,7 +437,7 @@ export default function Home() {
                 <span className="service-gallery-icon"><Icon name={serviceIcons[service]} /></span>
                 <span className="service-gallery-content">
                   <span className="service-gallery-title">{service}</span>
-                  <span className="service-gallery-action">Pedir orçamento <span aria-hidden="true">↗</span></span>
+                  <span className="service-gallery-action">Pedir orçamento <Icon name="arrow" /></span>
                 </span>
               </a>
             ))}
@@ -445,7 +449,7 @@ export default function Home() {
               <p>Nossa equipe ajuda você a encontrar a solução ideal.</p>
             </div>
             <a href="https://wa.me/5592988186043" target="_blank" rel="noreferrer">
-              Conversar com um especialista <span aria-hidden="true">↗</span>
+              Conversar com um especialista <Icon name="arrow" />
             </a>
           </div>
         </div>
@@ -489,7 +493,7 @@ export default function Home() {
                     </span>
                     <span className="product-installments">{product.installment} no cartão</span>
                     <span className="product-availability"><i /> Consulte disponibilidade</span>
-                    <span className="product-action">Solicitar orçamento <span aria-hidden="true">↗</span></span>
+                    <span className="product-action">Solicitar orçamento <Icon name="arrow" /></span>
                   </span>
                 </a>
                 </article>
@@ -510,8 +514,8 @@ export default function Home() {
             <h2>Tecnologia que protege.<br /><span>Confiança que conecta.</span></h2>
             <p>Soluções completas em segurança e conectividade, com atendimento especializado da Onliview, a confiança da Bemol e opção de crediário Bemol.</p>
             <div className="contact-benefits" aria-label="Benefícios da parceria">
-              <span><b>✓</b> Crediário Bemol</span>
-              <span><b>✓</b> Orçamento sem compromisso</span>
+              <span><Icon name="check" /> Crediário Bemol</span>
+              <span><Icon name="check" /> Orçamento sem compromisso</span>
             </div>
           </div>
           <div className="contact-partner" aria-label="Bemol, parceira da Onliview">
@@ -525,10 +529,10 @@ export default function Home() {
           </div>
           <div className="contact-actions">
             <a className="button button-light" href="https://wa.me/5592988186043" target="_blank" rel="noreferrer">
-              Conversar pelo WhatsApp <span aria-hidden="true">↗</span>
+              Conversar pelo WhatsApp <Icon name="arrow" />
             </a>
             <a href="tel:+5592988186043"><Icon name="phone" /> (92) 9 8818-6043</a>
-            <a href="mailto:onliview@onliview.com.br"><span className="mail-icon">✉</span> onliview@onliview.com.br</a>
+            <a href="mailto:onliview@onliview.com.br"><Icon name="mail" /> onliview@onliview.com.br</a>
             <a
               href="https://www.instagram.com/onliviewmult/?hl=pt-br"
               target="_blank"
@@ -567,7 +571,7 @@ export default function Home() {
           </div>
           <div className="footer-bottom">
             <span>© {new Date().getFullYear()} Onliview Multi Tecnologia. Todos os direitos reservados.</span>
-            <a href="#inicio">Voltar ao início ↑</a>
+            <a href="#inicio">Voltar ao início <Icon name="arrow" /></a>
           </div>
         </div>
       </footer>

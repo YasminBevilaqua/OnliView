@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
-
 :root {
   --green: #a7e83f;
   --green-dark: #4a8f24;
@@ -1499,6 +1497,27 @@ p {
   font-size: 16px;
 }
 
+.button svg,
+.contact-actions svg,
+.hero-actions svg,
+.hero-contact svg,
+.text-link svg,
+.footer-info svg,
+.footer-bottom svg,
+.contact-benefits svg,
+.service-gallery-action svg,
+.product-action svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+}
+
+.contact-benefits span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
 .contact-decoration {
   position: absolute;
   right: -135px;
@@ -1671,6 +1690,20 @@ p {
     width: calc(100% - 40px);
   }
 
+  html,
+  body,
+  main,
+  .hero,
+  .site-footer {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    position: relative;
+  }
+
   .products-section > .container {
     width: calc(100% - 36px);
   }
@@ -1685,6 +1718,19 @@ p {
 
   .footer-brand .brand-image {
     width: 160px;
+  }
+
+  .footer-main,
+  .footer-info,
+  .footer-bottom,
+  .footer-brand {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .footer-info > a {
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 
   .desktop-nav,
@@ -2302,6 +2348,16 @@ p {
     min-height: 68px;
     padding-inline: 14px;
     border-radius: 16px;
+  }
+
+  .site-header,
+  .site-header.is-released {
+    right: 0;
+    left: 0;
+  }
+
+  .site-header.is-released .header-inner {
+    width: calc(100% - 32px);
   }
 }
 
